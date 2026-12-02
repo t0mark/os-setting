@@ -118,6 +118,10 @@ alias go2='ssh -L 59000:localhost:5901 -C -N -l unitree 192.168.0.6'
 
 ## VS Code ssh 설정
 ```
+Host rby1.local
+  HostName rby1.local
+  User airlab
+  
 Host 창조2관_NPU_서버
   HostName 113.198.65.72
   User jairlab
@@ -126,6 +130,11 @@ Host 창조2관_NPU_서버
 Host 창조2관_GPU_서버
   HostName 113.198.65.72
   User ubuntu
+  Port 31022
+
+Host 창조2관_GPU_유저
+  HostName 113.198.65.72
+  User airlab_hw
   Port 31022
 
 Host 201호_서버
