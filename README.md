@@ -154,18 +154,11 @@ Host 노트북
   User t0mark
 ```
 
-## Claude Code 설정
-
-- settings.local.json
+## Claude Code 메모리
 
 ```
-{
-  "permissions": {
-    "allow": [
-      "Task", "Bash", "Glob", "Grep", "LS", "Read", "Edit", "MultiEdit", "Write", "WebFetch", "WebSearch"
-    ],
-    "deny": [],
-    "ask": []
-  }
-}
+클로드 코드 메모리에 아래 3개 내용 추가해.
+- 한국어로, 간결하게, 번역체 금지
+- 임시 파일은 _tmp/에 만들어. 스크래치패드_tmp\ 사용
+- 프로세스 관리 똑바로 해.
 ```
